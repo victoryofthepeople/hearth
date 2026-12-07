@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#faf9f6">
 <title>Home · Nico & Emmy</title>
 <meta property="og:title" content="Home · a reading for Nico & Emmy">
-<meta property="og:description" content="Two eights. One infinity.">
+<meta property="og:description" content="A reading for the two of us.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@ html{scroll-behavior:smooth}
 body{font-variant-numeric:lining-nums;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
 body::before{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;opacity:.05;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  animation:grain 8s steps(10) infinite}
+}
 @keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-5%,5%)}40%{transform:translate(5%,-8%)}60%{transform:translate(-8%,2%)}80%{transform:translate(4%,6%)}}
 .glow{position:fixed;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;animation:breathe 9s ease-in-out infinite}
 .glow.g1{width:70vw;height:70vw;max-width:620px;max-height:620px;left:-20vw;top:-10vh;background:radial-gradient(circle,rgba(255,215,0,.22),transparent 70%)}
@@ -31,7 +31,7 @@ body::before{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50
 @keyframes breathe{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
 
 main{position:relative;z-index:1}
-section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:13vh 22px;text-align:center;position:relative}
+section{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:76px 22px;text-align:center;position:relative}
 .wrap{width:100%;max-width:560px;margin:0 auto}
 .eyebrow{font-family:var(--display);letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:var(--gold-600)}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,8vw,50px);line-height:1.05;margin:14px 0 16px}
@@ -52,6 +52,8 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .orbit{width:min(300px,78vw);margin:8px auto 4px;display:block;overflow:visible}
 .orbit .track{fill:none;stroke:var(--gold-300);stroke-width:.8;opacity:.6}
 .hero .def{font-family:var(--serif);font-style:italic;font-size:clamp(21px,5vw,26px);line-height:1.35;color:var(--body);max-width:440px;margin:12px auto 0}
+.hero,#eights,#end{min-height:100svh}
+.hero{padding-bottom:84px}
 .cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:var(--gold-500);font-family:var(--display);animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
 
@@ -62,7 +64,7 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .time .clock{font-family:var(--serif);font-size:40px;line-height:1.1;margin:6px 0 4px}
 .time .math{font-size:13px;color:var(--muted);font-weight:300;min-height:40px}
 .time .eq{font-family:var(--serif);font-size:30px;margin-top:4px}
-.eight{font-family:var(--serif);font-size:clamp(120px,34vw,180px);line-height:1;margin:10px auto 0;display:inline-block;transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
+.eight{font-family:var(--serif);font-size:clamp(120px,34vw,180px);line-height:1;margin:10px auto 0;display:inline-block;transition:transform 1.4s cubic-bezier(.6,0,.2,1)}
 .eight.turn{transform:rotate(90deg)}
 
 /* WHO */
@@ -72,7 +74,7 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .person.n{background:linear-gradient(135deg,rgba(255,250,240,.85),rgba(248,241,225,.7))}
 .person .nm{font-family:var(--display);font-size:12px;letter-spacing:.26em}
 .person .tag{font-family:var(--serif);font-size:26px;line-height:1.15;margin:2px 0 12px}
-.trait{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid rgba(184,142,68,.18)}
+.trait{display:grid;grid-template-columns:1fr;gap:2px;padding:9px 0;border-top:1px solid rgba(184,142,68,.18)}
 .trait .k{font-size:11px;letter-spacing:.06em;color:var(--muted);line-height:1.35}
 .trait .k b{display:block;font-weight:500;color:var(--ink);font-size:13px;letter-spacing:0}
 .trait .v{font-family:var(--serif);font-size:18px;line-height:1.3;color:var(--body)}
@@ -89,8 +91,9 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .tabs button{font-family:var(--sans);font-size:12px;letter-spacing:.04em;padding:8px 13px;border-radius:999px;border:1px solid var(--gold-200);background:rgba(255,255,255,.7);color:var(--muted);cursor:pointer;transition:all .3s}
 .tabs button.on{background:linear-gradient(135deg,#fff6dd,#f8e8bf);border-color:var(--gold-400);color:var(--gold-700);box-shadow:0 6px 20px -10px rgba(184,142,68,.6)}
 .tabs button.tense.on{background:linear-gradient(135deg,#fff3f3,#fde0e0);border-color:var(--rose-400);color:var(--rose-600)}
-.wheel{width:100%;max-width:430px;height:auto;display:block;margin:14px auto 6px;overflow:visible}
-.wheel .sn{font-family:var(--sans);font-size:9.5px;letter-spacing:.06em;fill:#8d7550}
+.wheel{width:100%;max-width:400px;height:auto;display:block;margin:14px auto 6px;overflow:visible}
+.wheel .sn{font-family:var(--sans);font-size:12px;letter-spacing:.12em;fill:#8d7550}
+.wheel .halo{paint-order:stroke;stroke:#faf9f6;stroke-width:4px;stroke-linejoin:round}
 .wheel .dot{transition:r .5s,opacity .5s}
 .wheel .lbl{font-family:var(--serif);transition:opacity .4s;paint-order:stroke;stroke:#faf9f6;stroke-width:5px;stroke-linejoin:round}
 .legend{display:flex;justify-content:center;gap:20px;font-size:12px;color:var(--muted)}
@@ -108,7 +111,7 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .meter .mk{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;border:3px solid var(--gold-500);box-shadow:0 0 12px rgba(255,200,80,.7);transition:left 1s cubic-bezier(.2,.8,.2,1)}
 .detail.tense .meter .mk{border-color:var(--rose-500)}
 .meter .scale{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-top:7px}
-.nav{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin:10px auto 0;max-width:340px}
 .nav button{font-family:var(--sans);font-size:12px;border:none;background:none;color:var(--gold-600);cursor:pointer;padding:6px 2px;letter-spacing:.06em}
 .nav span{font-size:11px;color:var(--muted)}
 
@@ -125,8 +128,8 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .sys .pair .pe .val{color:var(--rose-600)} .sys .pair .pn .val{color:var(--gold-600)}
 .sys .pair .mean{font-size:12.5px;color:var(--body);line-height:1.4;font-weight:300}
 .sys .so{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.38;color:var(--body);margin-top:14px}
-.sum{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--serif);font-size:28px;margin:4px 0 2px}
-.sum b{font-weight:400;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold-300)}
+.sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;font-family:var(--serif);font-size:28px;margin:4px 0 2px}
+.sum b{flex-shrink:0;font-weight:400;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold-300)}
 .sum b.e{color:var(--rose-600);border-color:var(--rose-300)} .sum b.n{color:var(--gold-600)}
 .sum b.r{background:radial-gradient(circle,rgba(255,215,0,.35),rgba(255,215,0,.05));color:var(--gold-700);border-color:var(--gold-400);box-shadow:0 0 24px rgba(255,215,0,.35)}
 
@@ -134,7 +137,7 @@ p.lead{font-family:var(--serif);font-size:clamp(20px,4.6vw,23px);line-height:1.4
 .pace{width:min(360px,86vw);margin:22px auto 6px;display:block;overflow:visible}
 
 /* DECK */
-.deck{position:relative;margin:26px auto 0;max-width:420px;height:250px;perspective:1000px}
+.deck{position:relative;margin:26px auto 0;max-width:420px;height:270px;perspective:1000px}
 .qcard{position:absolute;inset:0;border-radius:26px;padding:26px 24px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;
   transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s;cursor:pointer;box-shadow:0 18px 40px -24px rgba(122,91,43,.45)}
 .qcard.n{background:linear-gradient(135deg,#fffaf0,#f8f1e1);border:1px solid var(--gold-300)}
@@ -177,8 +180,7 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
       <circle r="13" fill="url(#fire)"><animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite"><mpath href="#lem"/></animateMotion></circle>
     </svg>
     <h1 class="word gold-text rv d2">home</h1>
-    <p class="eyebrow rv d3">your dynamic word</p>
-    <p class="def rv d4">Not a place. A feeling. One of you is the shelter, one of you is the spark, and wherever you're together is home.</p>
+    <p class="def rv d4">I went looking for everything that lines up between us. It kept coming back to this word.</p>
   </div>
   <div class="cue">SCROLL</div>
 </section>
@@ -188,7 +190,7 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
   <div class="wrap">
     <p class="eyebrow rv">Emmy noticed this first</p>
     <h2 class="rv d1">Two <em>eights</em></h2>
-    <p class="lead rv d2">Add up the numbers of the minute you were each born.</p>
+    <p class="lead rv d2">Add up the digits of the time you were each born.</p>
     <div class="times">
       <div class="time glass rv d2"><div class="who">EMMY</div><div class="clock e-c">2:51</div><div class="math" data-steps="2 + 5 + 1"></div><div class="eq" data-final="8">&nbsp;</div></div>
       <div class="time glass rv d3"><div class="who">NICO</div><div class="clock n-c">8:36</div><div class="math" data-steps="8 + 3 + 6 = 17|1 + 7"></div><div class="eq" data-final="8">&nbsp;</div></div>
@@ -201,26 +203,25 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
 <!-- WHO YOU EACH ARE -->
 <section id="who">
   <div class="wrap">
-    <p class="eyebrow rv">before the two of you, the each of you</p>
+    <p class="eyebrow rv">first, each of you on your own</p>
     <h2 class="rv d1">Who you <em>each are</em></h2>
-    <p class="lead rv d2">Astrology looks at where three things were in the sky when you were born: the Sun, the Moon, and the sign rising on the horizon.</p>
     <div class="who-grid">
       <div class="person glass e rv d2">
         <div class="nm e-c">EMMY</div>
-        <div class="tag">The one who makes it feel safe</div>
-        <div class="trait"><div class="k"><b>Cancer Sun</b>your core self</div><div class="v">Caring, loyal, protective. You make people feel at home.</div></div>
-        <div class="trait"><div class="k"><b>Pisces Moon</b>your feelings</div><div class="v">Deep, tender and intuitive. You feel what others feel.</div></div>
-        <div class="trait"><div class="k"><b>Gemini Rising</b>how people first meet you</div><div class="v">Curious, bright, easy to talk to.</div></div>
+        <div class="tag">Deep feeling, bright light</div>
+        <div class="trait"><div class="k"><b>Cancer Sun</b></div><div class="v">Fiercely loyal and protective. You build a world people want to stay in.</div></div>
+        <div class="trait"><div class="k"><b>Pisces Moon</b></div><div class="v">Intuitive and imaginative. You read the room before anyone speaks.</div></div>
+        <div class="trait"><div class="k"><b>Gemini Rising</b></div><div class="v">Quick, magnetic, impossible to be bored around.</div></div>
       </div>
       <div class="person glass n rv d3">
         <div class="nm n-c">NICO</div>
-        <div class="tag">The one who lights the way</div>
-        <div class="trait"><div class="k"><b>Sagittarius Sun</b>your core self</div><div class="v">An explorer. Big dreams, big heart, needs room to roam.</div></div>
-        <div class="trait"><div class="k"><b>Aries Moon</b>your feelings</div><div class="v">You feel fast and fierce, and want to act on it right away.</div></div>
-        <div class="trait"><div class="k"><b>Leo Rising</b>how people first meet you</div><div class="v">Warm, bright, generous. You light up a room.</div></div>
+        <div class="tag">Big fire, tender core</div>
+        <div class="trait"><div class="k"><b>Sagittarius Sun</b></div><div class="v">Restless in the best way. Drawn to big ideas and wide-open horizons.</div></div>
+        <div class="trait"><div class="k"><b>Aries Moon</b></div><div class="v">Honest and all in. When you care about someone, they never have to guess.</div></div>
+        <div class="trait"><div class="k"><b>Leo Rising</b></div><div class="v">Warm and unmistakable. People feel you the second you walk in.</div></div>
       </div>
     </div>
-    <p class="mix rv d4">Her signs are mostly <span class="e-c">water</span>: deep and steady.<br>His are mostly <span class="n-c">fire</span>: bright and moving.<br>Water keeps fire safe. Fire keeps water warm.</p>
+    <p class="mix rv d4">On top, Emmy leans <span class="e-c">water</span> and Nico leans <span class="n-c">fire</span>. Look closer and you each carry both: she has Leo fire in how she loves and talks, and he has Pisces and Cancer water under all that heat.</p>
   </div>
 </section>
 
@@ -229,14 +230,11 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
   <div class="wrap">
     <p class="eyebrow rv">where your charts meet</p>
     <h2 class="rv d1">Six places your <em>skies connect</em></h2>
-    <div class="howto glass rv d2">
-      <div><i>1</i><span>The circle is <strong>the sky</strong>, split into the 12 signs. <span class="n-c">Gold dots</span> are where Nico's planets were when he was born. <span class="e-c">Pink dots</span> are Emmy's.</span></div>
-      <div><i>2</i><span>Each planet stands for <strong>one part of a person</strong>: the Moon is your feelings, Venus is how you love, and so on.</span></div>
-      <div><i>3</i><span>When one of his planets lands <strong>on</strong> one of hers, or at a special angle from it, those two parts of you are linked. <strong>Tap each link</strong> below.</span></div>
-    </div>
+    <p class="lead rv d2">Both your charts on one wheel: <span class="e-c">pink</span> for Emmy's planets, <span class="n-c">gold</span> for Nico's. Tap a link to see where they line up and what it means.</p>
     <div class="tabs" id="tabs"></div>
     <svg class="wheel" id="wheel" viewBox="-220 -220 440 440" role="img" aria-label="Both birth charts on one circle, showing one link at a time"></svg>
     <div class="legend"><span class="le">Emmy</span><span class="ln">Nico</span></div>
+    <div class="nav"><button id="prev">← back</button><span id="count"></span><button id="next">next →</button></div>
     <div class="detail glass" id="detail">
       <div class="area" id="dArea"></div>
       <div class="line" id="dLine"></div>
@@ -248,7 +246,6 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
       <div class="meter"><div class="bar"><div class="mk" id="dMk" style="left:0%"></div></div>
         <div class="scale"><span>perfect</span><span>strong</span><span>noticeable</span></div></div>
       <p id="dOrb" style="font-size:16px;margin-top:8px;color:var(--muted)"></p>
-      <div class="nav"><button id="prev">← back</button><span id="count"></span><button id="next">next →</button></div>
     </div>
   </div>
 </section>
@@ -256,30 +253,30 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
 <!-- SYSTEMS -->
 <section id="systems">
   <div class="wrap">
-    <p class="eyebrow rv">other traditions, same answer</p>
-    <h2 class="rv d1">Every system says <em>the same thing</em></h2>
+    <p class="eyebrow rv">beyond Western astrology</p>
+    <h2 class="rv d1">Five traditions, <em>same pull</em></h2>
     <div class="systems">
 
       <div class="sys glass rv d2">
         <div class="k">Numerology</div>
-        <div class="what">Add up every digit of your birthday until you get one number. That's your <b>Life Path</b>: the role you came here to play.</div>
+        <div class="what">Add the digits of your birthday down to one digit (master numbers like 11 stay as they are). That's your <b>Life Path</b>.</div>
         <div class="pair">
-          <div class="pe"><div class="who">EMMY</div><div class="val">4</div><div class="mean">The builder. Steady, loyal, makes things real.</div></div>
-          <div class="pn"><div class="who">NICO</div><div class="val">11</div><div class="mean">A rare "master number." The visionary who inspires.</div></div>
+          <div class="pe"><div class="who">EMMY</div><div class="val">4</div><div class="mean">The architect. Sharp, devoted, turns vision into real life.</div></div>
+          <div class="pn"><div class="who">NICO</div><div class="val">11</div><div class="mean">A master number. Intuitive, electric, sees what's possible.</div></div>
         </div>
         <div class="so" style="text-align:center">Put your numbers together:</div>
-        <div class="sum"><b class="e">4</b>+<b class="n">11</b>=<span style="font-size:22px;color:var(--muted)">15 → 1+5 →</span><b class="r">6</b></div>
+        <div class="sum"><b class="e">4</b>+<b class="n">11</b><span style="font-size:17px;color:var(--muted)">= 15 → 1+5 =</span><b class="r">6</b></div>
         <div class="so" style="text-align:center">6 is the number of love, home and family.</div>
       </div>
 
       <div class="sys glass rv d2">
         <div class="k">Vedic astrology</div>
-        <div class="what">The ancient astrology of India. It measures the sky a little differently from Western astrology, so some signs shift. In it, you share the same <b>Moon sign</b>. Your Moon is your emotional self: how you feel and what makes you feel safe.</div>
+        <div class="what">Traditional Indian astrology measures the zodiac against the actual stars, which shifts signs back about 24°. In it, your Moons land in the same sign.</div>
         <div class="pair">
           <div class="pe"><div class="who">EMMY'S MOON</div><div class="val">Pisces</div><div class="mean">Tender, dreamy, deeply intuitive.</div></div>
-          <div class="pn"><div class="who">NICO'S MOON</div><div class="val">Pisces</div><div class="mean">Same sign. Same way of feeling.</div></div>
+          <div class="pn"><div class="who">NICO'S MOON</div><div class="val">Pisces</div><div class="mean">Under all his fire, the same tender depth.</div></div>
         </div>
-        <div class="so">You feel things the same way, which is why you can often sense each other's mood without a word.</div>
+        <div class="so">Same emotional wavelength: you often catch each other's mood before anyone says a word.</div>
       </div>
 
       <div class="sys glass rv d2">
@@ -294,22 +291,22 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
 
       <div class="sys glass rv d2">
         <div class="k">Chinese zodiac</div>
-        <div class="what">The year you were born gives you an animal.</div>
+        <div class="what">The twelve animals fall into four trios of natural best matches.</div>
         <div class="pair">
-          <div class="pe"><div class="who">EMMY</div><div class="val">Rabbit</div><div class="mean">Gentle, kind, loves a peaceful home.</div></div>
-          <div class="pn"><div class="who">NICO</div><div class="val">Goat</div><div class="mean">Creative, warm-hearted, a dreamer.</div></div>
+          <div class="pe"><div class="who">EMMY</div><div class="val">Rabbit</div><div class="mean">Graceful, perceptive, quick-witted, loves beauty.</div></div>
+          <div class="pn"><div class="who">NICO</div><div class="val">Goat</div><div class="mean">Warm-hearted, artistic, loyal to his people.</div></div>
         </div>
-        <div class="so">Rabbit and Goat are traditionally one of the best matches in the whole zodiac. You both value kindness, peace and a home that feels good.</div>
+        <div class="so">Rabbit, Goat and Pig make up one of those trios, so you're in the same one: traditionally among the strongest matches there is.</div>
       </div>
 
       <div class="sys glass rv d2">
         <div class="k">Human Design</div>
-        <div class="what">A newer system that blends astrology and other traditions to describe how your energy works.</div>
+        <div class="what">A modern system that maps how you use your energy and make decisions.</div>
         <div class="pair">
-          <div class="pe"><div class="who">EMMY</div><div class="val">Generator</div><div class="mean">Steady, lasting energy that brings things to life.</div></div>
-          <div class="pn"><div class="who">NICO</div><div class="val">Manifestor</div><div class="mean">Gets the idea and starts it.</div></div>
+          <div class="pe"><div class="who">EMMY</div><div class="val">Generator</div><div class="mean">A powerhouse. When something lights her up, her energy moves mountains.</div></div>
+          <div class="pn"><div class="who">NICO</div><div class="val">Manifestor</div><div class="mean">A catalyst. Built to open new doors and set things moving.</div></div>
         </div>
-        <div class="so">He sparks it, she keeps it going. The one rule for his type is to tell people before he takes off, and that's exactly what keeps the two of you in sync.</div>
+        <div class="so">He opens doors, and she brings the power that makes things catch fire.</div>
       </div>
 
     </div>
@@ -327,8 +324,8 @@ footer{font-size:11px;color:var(--muted);font-weight:300;padding:0 24px 40px;tex
       <circle r="6" fill="#e0b040"><animateMotion dur="3.4s" repeatCount="indefinite" path="M10,60 C70,10 130,110 190,60 S310,10 350,60"/></circle>
       <circle r="6" fill="#e88a8a"><animateMotion dur="6.8s" repeatCount="indefinite" path="M10,60 C110,30 250,90 350,60"/></circle>
     </svg>
-    <p class="lead rv d3">His fire moves fast. Her water moves deep. When he rushes, she can feel swept along. When she goes quiet, he can feel shut out. Neither of you is wrong.</p>
-    <p class="lead rv d4" style="margin-top:16px"><span class="gold-text" style="font-weight:600">The fix is small:</span> before he changes direction, he tells her first. She gets the time to feel it through.</p>
+    <p class="lead rv d3">You both move with real force, on different clocks. His impulse fires fast. Hers runs deep and hits hard once she's sure. When he jumps ahead without warning, it can feel sudden. When she pulls inward to think, he can feel locked out.</p>
+    <p class="lead rv d4" style="margin-top:16px"><span class="gold-text" style="font-weight:600">The fix is simple:</span> he brings her in before he changes course, and she lets him in before she pulls back.</p>
   </div>
 </section>
 
@@ -365,28 +362,28 @@ const NAME={Sun:'Sun',Moon:'Moon',Mercury:'Mercury',Venus:'Venus',Mars:'Mars',Ju
 const SIGNS=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
 const KIND={
   on:{verb:'sits right on',what:''},
-  flow:{verb:'flows with',what:'exactly a third of the circle apart, the angle astrologers call the easiest flow'},
+  flow:{verb:'flows with',what:'about a third of the circle apart, the angle astrologers call the easiest flow'},
   push:{verb:'pushes against',what:'a quarter of the circle apart, the angle of friction that makes you grow'}
 };
 const LINKS=[
- {id:'commit',tab:'Commitment',line:'This is built to last.',e:'Sun',n:'Saturn',kind:'on',orb:0.9,
+ {id:'commit',tab:'Commitment',line:'Staying power.',e:'Sun',n:'Saturn',kind:'on',orb:0.9,lead:'n',
   what:'His <b>Saturn</b> (the planet of commitment and building things that last) sits right on her <b>Sun</b> (her core self).',
-  mean:'Being with her makes him want to get serious and build a real life. Around him, she feels steady and held. Astrologers see this as one of the strongest signs of a relationship that goes the distance.'},
- {id:'words',tab:'Talking',line:'You get each other.',e:'Jupiter',n:'Mercury',kind:'flow',orb:0.6,
+  mean:'Her light brings out his most devoted side, and his steadiness gives her room to shine. Astrologers often read this as a sign of a bond built for the long run.'},
+ {id:'words',tab:'Talking',line:'You get each other.',e:'Jupiter',n:'Mercury',kind:'flow',orb:0.6,lead:'e',
   what:'Her <b>Jupiter</b> (growth, luck and generosity) flows with his <b>Mercury</b> (how he thinks and talks).',
-  mean:'She makes his ideas feel bigger and more possible. When he talks, she listens generously. Your conversations tend to leave you both more hopeful than when you started.'},
- {id:'path',tab:'Growing',line:'You grow in the same direction.',e:'Node',n:'Sun',kind:'flow',orb:3.0,
+  mean:'Her optimism opens up his thinking, and his focus gives her big ideas real shape. Talking together leaves you both thinking bigger than when you started.'},
+ {id:'path',tab:'Growing',line:'You grow in the same direction.',e:'Node',n:'Sun',kind:'flow',orb:3.0,lead:'e',
   what:'Her <b>North Node</b> (the direction her life is pulling her to grow) flows with his <b>Sun</b> (his core self).',
-  mean:'Simply by being himself, he helps her become who she is meant to be. Your growth is pointed the same way, so neither of you has to shrink for the other.'},
- {id:'chem',tab:'Chemistry',line:'When she feels it, he moves on it.',e:'Moon',n:'Mars',kind:'on',orb:4.4,
+  mean:'Her North Node is in Leo, pulling her toward taking up space and shining out loud. His Sagittarius Sun loves that fire in her and cheers it on.'},
+ {id:'chem',tab:'Chemistry',line:'Instant pull.',e:'Moon',n:'Mars',kind:'on',orb:4.4,lead:'n',
   what:'His <b>Mars</b> (drive, desire and action) sits on her <b>Moon</b> (her feelings).',
-  mean:'His energy is wired straight to her emotions. When she feels something, he wants to do something about it: protect, show up, make it right. That is the spark and the protectiveness between you.'},
- {id:'love',tab:'Affection',line:'Love that feels easy.',e:'Venus',n:'Moon',kind:'flow',orb:4.4,
+  mean:'Both sit in Pisces, so the pull between you is physical and emotional at once. You read each other\'s moods fast and meet them with real heat and tenderness.'},
+ {id:'love',tab:'Affection',line:'Love out loud.',e:'Venus',n:'Moon',kind:'flow',orb:4.4,lead:'e',
   what:'Her <b>Venus</b> (how she loves) flows with his <b>Moon</b> (what makes him feel cared for).',
-  mean:'The way she naturally shows love is exactly the kind of love that lands for him. Affection between you does not take effort. It just happens.'},
- {id:'edge',tab:'The edge',line:'Different speeds.',e:'Mars',n:'Asc',kind:'push',orb:2.8,tense:true,
-  what:'Her <b>Mars</b> (her drive) pushes against his <b>Rising</b> (how he charges into the world).',
-  mean:'Her pace and his first-move energy rub a little. That is where the different speeds come from, and it is not a flaw. A little friction is what keeps a relationship growing instead of going stale.'}
+  mean:'Her Venus is in Leo, so she loves boldly and out loud. His Aries Moon is fire too, and he meets that with everything he has. Affection between you comes naturally.'},
+ {id:'edge',tab:'The edge',line:'Two strong wills.',e:'Mars',n:'Asc',kind:'push',orb:2.8,tense:true,lead:'e',
+  what:'Her <b>Mars</b> (her focused, fearless drive) pushes against his <b>Rising</b> (how he steps into a room).',
+  mean:'His instinct leaps forward while hers locks in deep. That rub is where your different speeds come from, and it is part of what keeps the spark alive.'}
 ];
 const NS='http://www.w3.org/2000/svg';
 const el=(t,a,p)=>{const x=document.createElementNS(NS,t);for(const k in a)x.setAttribute(k,a[k]);p&&p.appendChild(x);return x};
@@ -398,16 +395,16 @@ const defs=el('defs',{},W);
 const rg=el('radialGradient',{id:'core'},defs);el('stop',{offset:'0','stop-color':'#fff3c4','stop-opacity':'.85'},rg);el('stop',{offset:'1','stop-color':'#fff3c4','stop-opacity':'0'},rg);
 el('circle',{r:208,fill:'rgba(255,255,255,.55)',stroke:'#e0c58a','stroke-width':1},W);
 el('circle',{r:176,fill:'none',stroke:'#eedeb8','stroke-width':1},W);
-el('circle',{r:150,fill:'none',stroke:'#eedeb8','stroke-width':.8,'stroke-dasharray':'2 5'},W);
-el('circle',{r:110,fill:'none',stroke:'#fbd4d4','stroke-width':.8,'stroke-dasharray':'2 5'},W);
+el('circle',{r:146,fill:'none',stroke:'#eedeb8','stroke-width':.8,'stroke-dasharray':'2 5'},W);
+el('circle',{r:108,fill:'none',stroke:'#fbd4d4','stroke-width':.8,'stroke-dasharray':'2 5'},W);
 el('circle',{r:84,fill:'url(#core)'},W);
 for(let i=0;i<12;i++){
   const[a,b]=pt(i*30,176),[c,d]=pt(i*30,208);
   el('line',{x1:a,y1:b,x2:c,y2:d,stroke:'#e0c58a','stroke-width':1},W);
   const[x,y]=pt(i*30+15,192);
-  el('text',{x,y,'text-anchor':'middle','dominant-baseline':'central',class:'sn'},W).textContent=SIGNS[i];
+  el('text',{x,y,'text-anchor':'middle','dominant-baseline':'central',class:'sn'},W).textContent=SIGNS[i].slice(0,3).toUpperCase();
 }
-const RE=110, RN=150;
+const RE=108, RN=146;
 const lineG=el('g',{},W), dotG=el('g',{},W), lblG=el('g',{},W);
 const dots={};
 for(const k in E){const[x,y]=pt(E[k],RE);dots['e'+k]=el('circle',{cx:x,cy:y,r:4.5,fill:'#e16e6e',class:'dot',opacity:.35},dotG);}
@@ -419,9 +416,9 @@ const tagE=el('text',{class:'lbl','text-anchor':'middle','dominant-baseline':'ce
 const tagN=el('text',{class:'lbl','text-anchor':'middle','dominant-baseline':'central','font-size':15,fill:'#997435','font-weight':600},lblG);
 // center text
 const c1=el('text',{y:-30,'text-anchor':'middle',class:'lbl','font-size':19,fill:'#997435','font-style':'italic'},W);
-const c2=el('text',{y:-6,'text-anchor':'middle','font-size':10,fill:'#6f655a','font-family':'Inter','letter-spacing':'1.5'},W);
+const c2=el('text',{y:-6,'text-anchor':'middle','font-size':10,fill:'#6f655a','font-family':'Inter','letter-spacing':'1.5',class:'halo'},W);
 const c3=el('text',{y:20,'text-anchor':'middle',class:'lbl','font-size':19,fill:'#c24d4d','font-style':'italic'},W);
-const c4=el('text',{y:44,'text-anchor':'middle','font-size':10,fill:'#6f655a','font-family':'Inter'},W);
+const c4=el('text',{y:44,'text-anchor':'middle','font-size':10,fill:'#6f655a','font-family':'Inter',class:'halo'},W);
 
 function tagPos(lon,r,dir){return pt(lon,r+dir)}
 let cur=0;
@@ -433,15 +430,15 @@ function show(i,instant){
   halo.innerHTML='';
   [[E[L.e],RE,'#e16e6e'],[N[L.n],RN,'#d1a95e']].forEach(([lon,r,col])=>{const[x,y]=pt(lon,r);el('circle',{cx:x,cy:y,r:16,fill:col,opacity:.18},halo)});
   const[x1,y1]=pt(E[L.e],RE),[x2,y2]=pt(N[L.n],RN);
-  const mx=(x1+x2)/2*0.5,my=(y1+y2)/2*0.5;
-  link.setAttribute('d',`M${x1},${y1} Q${mx},${my} ${x2},${y2}`);
+  const mx=(x1+x2)/2*0.85,my=(y1+y2)/2*0.85;
+  link.setAttribute('d',L.kind==='on'?`M${x1},${y1} L${x2},${y2}`:`M${x1},${y1} Q${mx},${my} ${x2},${y2}`);
   link.setAttribute('stroke',L.tense?'#e16e6e':'#d1a95e');
   link.setAttribute('stroke-dasharray',L.tense?'5 5':'none');
   if(!L.tense){const len=link.getTotalLength();link.style.transition='none';link.style.strokeDasharray=len;link.style.strokeDashoffset=len;link.getBoundingClientRect();link.style.transition='stroke-dashoffset 1.2s ease';link.style.strokeDashoffset=0;}
   else{link.style.strokeDasharray='';link.style.strokeDashoffset=0;}
-  const[tx,ty]=pt(E[L.e]-11,RE);tagE.setAttribute('x',tx);tagE.setAttribute('y',ty);tagE.textContent=NAME[L.e];
-  const[ux,uy]=pt(N[L.n]+9,RN);tagN.setAttribute('x',ux);tagN.setAttribute('y',uy);tagN.textContent=NAME[L.n];
-  c1.textContent='His '+NAME[L.n];c2.textContent=KIND[L.kind].verb.toUpperCase();c3.textContent='her '+NAME[L.e];c4.textContent=L.orb+'° from perfect';
+  const[tx,ty]=pt(E[L.e],RE-25);tagE.setAttribute('x',tx);tagE.setAttribute('y',ty);tagE.textContent=NAME[L.e];
+  const[ux,uy]=pt(N[L.n],RN+20);tagN.setAttribute('x',ux);tagN.setAttribute('y',uy);tagN.textContent=NAME[L.n];
+  const nTxt=NAME[L.n],eTxt=NAME[L.e];if(L.lead==='n'){c1.textContent='His '+nTxt;c1.setAttribute('fill','#997435');c3.textContent='her '+eTxt;c3.setAttribute('fill','#c24d4d');}else{c1.textContent='Her '+eTxt;c1.setAttribute('fill','#c24d4d');c3.textContent='his '+nTxt;c3.setAttribute('fill','#997435');}c2.textContent=KIND[L.kind].verb.toUpperCase();c4.textContent=L.orb+'° from exact';
   document.querySelectorAll('#tabs button').forEach((b,j)=>b.classList.toggle('on',j===cur));
   const D=document.getElementById('detail');
   const fill=()=>{
@@ -451,8 +448,8 @@ function show(i,instant){
     document.getElementById('dWhat').innerHTML=L.what+(KIND[L.kind].what?' They sit '+KIND[L.kind].what+'.':' They are in the same spot of the sky.');
     document.getElementById('dMean').textContent=L.mean;
     document.getElementById('dMk').style.left=Math.min(L.orb/8,1)*100+'%';
-    const exact=L.orb<1?'Under 1° is rare: it is almost a perfect match.':L.orb<3.5?'That is a strong, clear link.':'Close enough to feel, every day.';
-    document.getElementById('dOrb').textContent='The sky is a circle of 360°. These two are only '+L.orb+'° away from a perfect '+(L.kind==='on'?'overlap':'angle')+'. '+exact;
+    const exact=L.orb<1?'Under 1° is rare: almost dead-on.':L.orb<3.5?'A tight, clear link.':'Close enough to feel every day.';
+    document.getElementById('dOrb').textContent='Each chart is a 360° circle. These two are '+L.orb+'° from a perfect '+(L.kind==='on'?'overlap':'angle')+'. '+exact;
     document.getElementById('count').textContent=(cur+1)+' of '+LINKS.length;
     D.classList.remove('fade');
   };
@@ -466,11 +463,11 @@ show(0,true);
 
 // ---- question deck ----
 const QS=[
- {f:'n',from:'Nico asks Emmy',q:'Tell me one thing you want our home to feel like.'},
- {f:'e',from:'Emmy asks Nico',q:'Tell me one adventure you want us to have before then.'},
+ {f:'n',from:'Nico asks Emmy',q:'Tell me one bold dream you haven\'t said out loud yet.'},
+ {f:'e',from:'Emmy asks Nico',q:'Tell me one small thing you want our home to have.'},
  {f:'both',from:'Ask each other',q:'When did you first know this was going to last?'},
  {f:'both',from:'Ask each other',q:'What is something I said once that you still think about?'},
- {f:'both',from:'Ask each other',q:'Who are you becoming since we have been together?'},
+ {f:'both',from:'Ask each other',q:'What part of you has come alive since we met?'},
  {f:'both',from:'Ask each other',q:'What is one way I make you feel safe?'},
  {f:'both',from:'Ask each other',q:'What is the little thing I do that makes you feel most loved?'},
  {f:'both',from:'Ask each other',q:'When I move too fast or go too quiet, what helps you most?'}
@@ -480,6 +477,7 @@ const cards=QS.map((Q,i)=>{const c=document.createElement('div');c.className='qc
 function layout(){cards.forEach((c,i)=>{c.className='qcard '+QS[i].f;const d=i-qi;c.style.zIndex=100-i;
   if(d<0)c.classList.add('gone');else if(d===1)c.classList.add('back1');else if(d===2)c.classList.add('back2');else if(d>2)c.classList.add('hide');})}
 function step(s){qi=(qi+s+QS.length)%QS.length;layout()}
+let sx=null;deck.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});deck.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){step(dx<0?1:-1)}sx=null});
 document.getElementById('qNext').onclick=()=>step(1);document.getElementById('qPrev').onclick=()=>step(-1);layout();
 
 // ---- reveals ----
@@ -491,11 +489,11 @@ const eio=new IntersectionObserver(es=>es.forEach(e=>{
   if(!e.isIntersecting)return;eio.disconnect();
   document.querySelectorAll('.time').forEach((t,ti)=>{
     const m=t.querySelector('.math'),q=t.querySelector('.eq');const steps=m.dataset.steps.split('|');
-    steps.forEach((s,i)=>setTimeout(()=>{m.innerHTML=steps.slice(0,i+1).join('<br>')},900+ti*500+i*900));
-    setTimeout(()=>{q.textContent='= '+q.dataset.final},900+ti*500+steps.length*900+200);
+    steps.forEach((s,i)=>setTimeout(()=>{m.innerHTML=steps.slice(0,i+1).join('<br>')},300+ti*300+i*500));
+    setTimeout(()=>{q.textContent='= '+q.dataset.final},300+ti*300+steps.length*500+150);
   });
-  setTimeout(()=>document.getElementById('eight').classList.add('turn'),4600);
-}),{threshold:.5});
+  setTimeout(()=>document.getElementById('eight').classList.add('turn'),2100);
+}),{threshold:.3});
 eio.observe(document.getElementById('eights'));
 
 // ---- infinity draw ----
